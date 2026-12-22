@@ -1,5 +1,6 @@
 """Step 2: every Mapillary photo near the candidates (id, position, date, heading, panorama or not) -> work/images.json"""
-import json, sys, time
+import json, sys
+from concurrent.futures import ThreadPoolExecutor
 from mly import get, TOKEN
 if not TOKEN: sys.exit("The MAPILLARY_TOKEN secret is missing: Settings > Secrets and variables > Actions > New repository secret.")
 S = json.load(open("work/sides.json")); STEP = .002
@@ -18,7 +19,7 @@ def fetch(la, ln, step):
     for i in r.get("data", []):
         c = (i.get("computed_geometry") or i.get("geometry") or {}).get("coordinates"); h = i.get("computed_compass_angle", i.get("compass_angle"))
         if c and h is not None: imgs[i["id"]] = [i["id"], round(c[1], 6), round(c[0], 6), i.get("captured_at") or 0, round(h, 1), int(bool(i.get("is_pano")))]
-for a, b in sorted(cells): fetch(a * STEP, b * STEP, STEP); time.sleep(.05)
+with ThreadPoolExecutor(6) as pool: list(pool.map(lambda c: fetch(c[0] * STEP, c[1] * STEP, STEP), sorted(cells)))
 json.dump(list(imgs.values()), open("work/images.json", "w"))
 print(len(cells), "map squares,", len(imgs), "photos,", full, "squares split,", failed, "failed")
 if failed > len(cells) * .1: sys.exit("Too many map squares failed: check the token.")

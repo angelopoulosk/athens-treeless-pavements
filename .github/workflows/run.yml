@@ -1,4 +1,5 @@
-# Runs one community of Athens: write its number (1-7) in run.txt and push, or start it by hand from the Actions tab.
+# Runs communities of Athens one after the other: write their numbers (1-7, with spaces) in run.txt and push, or start it by
+# hand from the Actions tab. When one community is done, the last job starts the next.
 # The Mapillary token is the MAPILLARY_TOKEN repository secret. Pull requests do not start this workflow.
 name: detect
 on:
@@ -7,7 +8,7 @@ on:
     paths: [run.txt]
   workflow_dispatch:
     inputs:
-      area: { description: "Community, 1 to 7", required: true, type: choice, options: ["1", "2", "3", "4", "5", "6", "7"] }
+      areas: { description: "Communities 1 to 7, with spaces, in order", required: true, type: string }
 permissions:
   contents: read
 concurrency: detect
@@ -15,15 +16,17 @@ jobs:
   prepare:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    outputs: { area: "${{ steps.a.outputs.area }}" }
+    outputs: { area: "${{ steps.a.outputs.area }}", rest: "${{ steps.a.outputs.rest }}" }
     steps:
       - uses: actions/checkout@v4
       - id: a
-        env: { ASKED: "${{ inputs.area }}" }
+        env: { ASKED: "${{ inputs.areas }}" }
         run: |
-          A="${ASKED:-$(head -1 run.txt | tr -cd '0-9')}"
-          case "$A" in [1-7]) echo "area=$A" >> "$GITHUB_OUTPUT";; *) echo "Not a community: $A"; exit 1;; esac
+          ALL="$(printf '%s' "${ASKED:-$(head -1 run.txt)}" | tr -cd '1-7 ' | xargs)"
+          A="${ALL%% *}"; REST="${ALL#"$A"}"; REST="${REST# }"
+          case "$A" in [1-7]) echo "area=$A" >> "$GITHUB_OUTPUT"; echo "rest=$REST" >> "$GITHUB_OUTPUT";; *) echo "Not a community: $A"; exit 1;; esac
       - run: python3 sides.py "${{ steps.a.outputs.area }}"
+        env: { KEEP_DONE: "${{ steps.a.outputs.area == '7' && '1' || '' }}" } # the 7th was checked by hand: its answers measure the accuracy
       - run: python3 images.py
         env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}" }
       - uses: actions/upload-artifact@v4
@@ -48,9 +51,10 @@ jobs:
     needs: [prepare, detect]
     if: always() && needs.prepare.result == 'success'
     runs-on: ubuntu-latest
-    permissions: { contents: write }
+    permissions: { contents: write, actions: write }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/download-artifact@v4
         with: { name: input, path: work }
       - uses: actions/download-artifact@v4
@@ -60,3 +64,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results && git commit -m "Results: $(tail -1 summary.txt)" -m "Photos (c) Mapillary contributors, CC BY-SA 4.0. Tree crowns: Urban ReLeaf, CC BY 4.0." && git push
+      - name: Start the next community
+        if: always() && needs.prepare.outputs.rest != ''
+        env: { GH_TOKEN: "${{ github.token }}", REST: "${{ needs.prepare.outputs.rest }}" }
+        run: gh workflow run run.yml --ref main -f areas="$REST"

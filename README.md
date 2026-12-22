@@ -15,7 +15,7 @@ Results go to `results/dkN/`, one folder per municipal community (1 to 7).
 
 ## Run it
 
-Add a [Mapillary access token](https://www.mapillary.com/dashboard/developers) as the repository secret `MAPILLARY_TOKEN`. Then write a community number in `run.txt` and push, or start «detect» from the Actions tab.
+Add a [Mapillary access token](https://www.mapillary.com/dashboard/developers) as the repository secret `MAPILLARY_TOKEN`. Then write community numbers in `run.txt`, such as `2 3 4`, and push, or start «detect» from the Actions tab. They run one after the other.
 
 ## Licences
 
