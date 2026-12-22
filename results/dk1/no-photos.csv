@@ -1,0 +1,6 @@
+﻿street,length_m,lat,lng,heading,street_view,block_key,side
+,21,37.970981,23.762393,73,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.970981%2C23.762393&heading=73,"37.9709,23.76244|37.97107,23.76236",R
+Δώρας Δ' Ίστρια,43,37.980711,23.744343,165,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.980711%2C23.744343&heading=165,"37.98065,23.74411|37.98076,23.74458",R
+Μαρασλή,95,37.981105,23.744677,145,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.981105%2C23.744677&heading=145,"37.98076,23.74458|37.98135,23.74512",R
+Μαιζώνος,39,37.987684,23.722745,192,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.987684%2C23.722745&heading=192,"37.98765,23.72296|37.98772,23.72253",L
+Μαιζώνος,39,37.987684,23.722745,12,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.987684%2C23.722745&heading=12,"37.98765,23.72296|37.98772,23.72253",R
