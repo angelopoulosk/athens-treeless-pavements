@@ -1,0 +1,62 @@
+# Runs one community of Athens: write its number (1-7) in run.txt and push, or start it by hand from the Actions tab.
+# The Mapillary token is the MAPILLARY_TOKEN repository secret. Pull requests do not start this workflow.
+name: detect
+on:
+  push:
+    branches: [main]
+    paths: [run.txt]
+  workflow_dispatch:
+    inputs:
+      area: { description: "Community, 1 to 7", required: true, type: choice, options: ["1", "2", "3", "4", "5", "6", "7"] }
+permissions:
+  contents: read
+concurrency: detect
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs: { area: "${{ steps.a.outputs.area }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: a
+        env: { ASKED: "${{ inputs.area }}" }
+        run: |
+          A="${ASKED:-$(head -1 run.txt | tr -cd '0-9')}"
+          case "$A" in [1-7]) echo "area=$A" >> "$GITHUB_OUTPUT";; *) echo "Not a community: $A"; exit 1;; esac
+      - run: python3 sides.py "${{ steps.a.outputs.area }}"
+      - run: python3 images.py
+        env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: input, path: work/, retention-days: 3 }
+  detect:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: input, path: work }
+      - run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet transformers pillow numpy
+      - run: python3 detect.py ${{ matrix.shard }} 18
+        env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: "out-${{ matrix.shard }}", path: work/out/, retention-days: 3 }
+  join:
+    needs: [prepare, detect]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: input, path: work }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "out-*", path: work/out, merge-multiple: true }
+      - run: python3 join.py ${{ needs.prepare.outputs.area }} | tee summary.txt
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results && git commit -m "Results: $(tail -1 summary.txt)" -m "Photos (c) Mapillary contributors, CC BY-SA 4.0. Tree crowns: Urban ReLeaf, CC BY 4.0." && git push
