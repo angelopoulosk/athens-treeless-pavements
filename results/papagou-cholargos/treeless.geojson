@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","license":"ODbL 1.0 (street lines from OpenStreetMap contributors); photos (c) Mapillary contributors, CC BY-SA 4.0","features":[
+{"type":"Feature","properties":{"k":"38.00043,23.78665|38.00097,23.78765","s":"R","street":"Μεσογείων","m":106,"photos":6,"img":"290795126085076","area":"papagou-cholargos"},"geometry":{"type":"LineString","coordinates":[[23.78665,38.00043],[23.78671,38.00046],[23.78687,38.00056],[23.78734,38.0008],[23.78758,38.00093],[23.78765,38.00097]]}},
+{"type":"Feature","properties":{"k":"38.00819,23.80391|38.00848,23.80462","s":"R","street":"Μεσογείων","m":70,"photos":6,"img":"6084728654874365","area":"papagou-cholargos"},"geometry":{"type":"LineString","coordinates":[[23.80391,38.00819],[23.80462,38.00848]]}}
+]}
