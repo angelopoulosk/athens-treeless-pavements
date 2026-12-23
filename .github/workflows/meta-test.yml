@@ -1,0 +1,36 @@
+# Branch meta-test only: tree cover over every pavement of Athens by the Meta / WRI canopy height map, at three heights,
+# next to the Urban ReLeaf crowns, to compare both with pavements checked by hand.
+name: meta test
+on:
+  push:
+    branches: [meta-test]
+    paths: [.github/workflows/meta-test.yml]
+permissions: { contents: write }
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null
+          pip install --quiet osmium shapely rasterio numpy
+          curl -sSfL --retry 4 --retry-all-errors -A "fitepseto.com data build (https://fitepseto.com)" -o g.pbf https://download.geofabrik.de/europe/greece-latest.osm.pbf
+          osmium extract -b 23.60,37.88,23.90,38.12 g.pbf -o attica.osm.pbf --overwrite && rm g.pbf
+          mkdir -p chm results/cover
+          for t in 1221002030 1221002031 1221002032 1221002033 1221002120 1221002122; do
+            aws s3 cp --no-sign-request --only-show-errors s3://dataforgood-fb-data/forests/v2/global/dinov3_global_chm_v2_ml3/chm/$t.tif chm/$t.tif || echo "missing $t"
+          done
+          one() {
+            KEEP_DONE=1 COVER_OUT=results/cover/crowns-$1.json python3 sides.py $1
+            for m in 2 3 5; do CANOPY_M=$m python3 streets.py $1 >/dev/null; KEEP_DONE=1 META=1 COVER_OUT=results/cover/meta$m-$1.json python3 sides.py $1; done
+          }
+          for n in 7 1 2 3 4 5 6; do one $n; done
+          python3 - <<'PY'
+          import rasterio, glob
+          for f in sorted(glob.glob("chm/*.tif")):
+              with rasterio.open(f) as r: print(f, r.tags(), r.dtypes, r.nodata)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/cover && git commit -qm "Tree cover per pavement: Meta canopy height and Urban ReLeaf crowns" && git push

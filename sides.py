@@ -66,7 +66,7 @@ def around(g, x, y):
     for i in (-1, 0, 1):
         for j in (-1, 0, 1): yield from g.get((int(x // G) + i, int(y // G) + j), ())
 crowns = grid([(*xy(float(r["lat"]), float(r["lng"])), float(r["r_m"])) for r in csv.DictReader(gzip.open("data/crowns.csv.gz", "rt"))])
-if FAR:
+if FAR or os.environ.get("META"):
     import numpy as np
     z = np.load(f"work/canopy-{AREA}.npz"); TILES = []
     for k in z.files:
@@ -97,6 +97,7 @@ def look(P, sgn, near, far):
             t += 2
     return (hit / n if n else 1), rep
 
+COVER = {}
 out, count = [], dict(sides=0, crowns=0, reports=0, answered=0)
 for key, (ids, name, cls) in blocks.items():
     g = [pos[n] for n in ids]; P = [xy(*p) for p in g]; L = length(P)
@@ -105,6 +106,7 @@ for key, (ids, name, cls) in blocks.items():
         if not any(seg[a, b][k] for a, b in zip(ids, ids[1:])): continue
         count["sides"] += 1; o = OFFSET[cls]
         cover, rep = look(P, 1 if side == "L" else -1, max(2, o - 2), o + 3)
+        COVER[f"{key}#{side}"] = [round(cover, 3), name, round(L)]
         if cover > .10: count["crowns"] += 1; continue
         if rep: count["reports"] += 1; continue
         if (key, side) in done: count["answered"] += 1; continue
@@ -113,3 +115,5 @@ out.sort(key=lambda x: (x["k"], x["s"]))
 json.dump(out, open("work/sides.json", "w"), ensure_ascii=False)
 print(f"{'community ' if AREA.isdigit() else ''}{AREA}: {count['sides']} pavements of 20 m or more; left out: {count['crowns']} with crowns, {count['reports']} with reports, "
       f"{count['answered']} answered; {len(out)} candidates, {sum(x['m'] for x in out) / 1000:.1f} km")
+
+if os.environ.get("COVER_OUT"): json.dump(COVER, open(os.environ["COVER_OUT"], "w"), ensure_ascii=False)

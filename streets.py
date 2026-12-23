@@ -6,7 +6,7 @@ import glob, json, math, os, sys
 import numpy as np, osmium, rasterio, shapely
 from rasterio.windows import from_bounds
 from common import MX, MY
-AREA = sys.argv[1]; os.makedirs("work", exist_ok=True)
+LIMIT = float(os.environ.get("CANOPY_M", 3)); AREA = sys.argv[1]; os.makedirs("work", exist_ok=True)
 def rings(poly): return [[(r[i], r[i + 1]) for i in range(0, len(r) - 1, 2)] for r in poly]
 if AREA.isdigit():
     p = next(a for a in json.load(open("data/areas.json")) if a["id"] == int(AREA))["p"]; P = [[p]]
@@ -86,7 +86,7 @@ for k, f in enumerate(sorted(glob.glob("chm/*.tif"))):
         b = r.bounds; a = (max(x0, b.left), max(y0, b.bottom), min(x1, b.right), min(y1, b.top))
         if a[0] >= a[2] or a[1] >= a[3]: continue
         win = from_bounds(*a, r.transform).round_offsets().round_lengths(); z = r.read(1, window=win); t = r.window_transform(win)
-        parts[f"m{k}"] = np.packbits(z >= 3); parts[f"i{k}"] = np.array([t.c, t.f, t.a, t.e, *z.shape]); seen += z.size
-        print(" ", f, z.shape, "pixel", round(t.a, 2), "canopy", round(float((z >= 3).mean()) * 100, 1), "%")
+        parts[f"m{k}"] = np.packbits(z >= LIMIT); parts[f"i{k}"] = np.array([t.c, t.f, t.a, t.e, *z.shape]); seen += z.size
+        print(" ", f, z.shape, "pixel", round(t.a, 2), "canopy", round(float((z >= LIMIT).mean()) * 100, 1), "%")
 assert seen, "no canopy height tile covers this council"
 np.savez_compressed(f"work/canopy-{AREA}.npz", **parts)
