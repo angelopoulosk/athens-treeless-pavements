@@ -1,0 +1,8 @@
+﻿street,length_m,lat,lng,heading,street_view,block_key,side
+Τηρέως,105,37.990137,23.705137,131,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.990137%2C23.705137&heading=131,"37.99016,23.70472|37.9905,23.70552",R
+Θεσσαλίας,82,37.994249,23.693992,36,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.994249%2C23.693992&heading=36,"37.99403,23.69437|37.99445,23.6936",R
+,32,38.008678,23.719920,90,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.008678%2C23.719920&heading=90,"38.00856,23.71999|38.00882,23.71993",R
+Σοφιανόπουλου,50,38.012990,23.727415,188,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.012990%2C23.727415&heading=188,"38.01297,23.7277|38.01301,23.72713",L
+Σοφιανόπουλου,50,38.012990,23.727415,8,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.012990%2C23.727415&heading=8,"38.01297,23.7277|38.01301,23.72713",R
+Βουρδούμπα,41,38.013890,23.726581,186,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.013890%2C23.726581&heading=186,"38.01387,23.72681|38.0139,23.72635",L
+Βουρδούμπα,41,38.013890,23.726581,6,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.013890%2C23.726581&heading=6,"38.01387,23.72681|38.0139,23.72635",R
