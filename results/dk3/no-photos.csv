@@ -1,0 +1,8 @@
+﻿street,length_m,lat,lng,heading,street_view,block_key,side
+Νεφέλης,32,37.969611,23.704428,204,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.969611%2C23.704428&heading=204,"37.96954,23.70459|37.96967,23.70426",L
+Νεφέλης,32,37.969611,23.704428,24,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.969611%2C23.704428&heading=24,"37.96954,23.70459|37.96967,23.70426",R
+Δημητρίου Αιγινήτου,29,37.972535,23.719454,54,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.972535%2C23.719454&heading=54,"37.97243,23.71955|37.97262,23.71933",R
+Δαμέου,59,37.980286,23.716345,218,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.980286%2C23.716345&heading=218,"37.98012,23.71661|37.9805,23.71615",L
+Κεραμεικού,34,37.980421,23.715983,149,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.980421%2C23.715983&heading=149,"37.98035,23.71581|37.9805,23.71615",R
+,40,37.986385,23.706557,312,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.986385%2C23.706557&heading=312,"37.98621,23.70657|37.98652,23.70671",L
+,40,37.986385,23.706557,132,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.986385%2C23.706557&heading=132,"37.98621,23.70657|37.98652,23.70671",R
