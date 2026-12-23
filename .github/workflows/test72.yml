@@ -1,0 +1,19 @@
+# Branch photo-fixes only: the real steps 2 and 3 on the 72 council pavements judged by eye.
+name: test 72
+on:
+  push: { branches: [photo-fixes], paths: [detect.py, images.py, test72.json, .github/workflows/test72.yml] }
+permissions: { contents: read }
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet transformers pillow numpy
+      - run: mkdir -p work && cp test72.json work/sides.json && python3 images.py && python3 detect.py ${{ matrix.shard }} 12
+        env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: "t72-${{ matrix.shard }}", path: work/out/, retention-days: 3 }
