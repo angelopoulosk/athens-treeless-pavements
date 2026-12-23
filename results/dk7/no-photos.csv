@@ -1,0 +1,4 @@
+﻿street,length_m,lat,lng,heading,street_view,block_key,side
+Μηλεών,20,37.988060,23.756665,282,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.988060%2C23.756665&heading=282,"37.98797,23.75664|37.98815,23.75669",L
+Ουράνη Κ.,113,37.997259,23.779919,222,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.997259%2C23.779919&heading=222,"37.99692,23.7804|37.9976,23.77944",L
+Αντώνη Χριστοφορίδη,57,37.997825,23.780345,43,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.997825%2C23.780345&heading=43,"37.99765,23.78058|37.998,23.78011",R
