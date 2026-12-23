@@ -1,0 +1,8 @@
+﻿street,length_m,lat,lng,heading,street_view,block_key,side
+Καστελίου,21,38.011625,23.742830,270,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.011625%2C23.742830&heading=270,"38.01153,23.74283|38.01172,23.74283",L
+Καστελίου,21,38.011625,23.742830,90,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.011625%2C23.742830&heading=90,"38.01153,23.74283|38.01172,23.74283",R
+Κ. Ραΐσης,30,38.011930,23.741990,184,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.011930%2C23.741990&heading=184,"38.01192,23.74216|38.01193,23.74182",L
+Κ. Ραΐσης,30,38.011930,23.741990,4,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.011930%2C23.741990&heading=4,"38.01192,23.74216|38.01193,23.74182",R
+Ζαφειρόπουλου,124,38.020945,23.726605,125,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.020945%2C23.726605&heading=125,"38.02048,23.72621|38.02141,23.727",R
+Αβύδου,62,38.024090,23.744240,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.024090%2C23.744240&heading=153,"38.02396,23.74393|38.02422,23.74455",R
+Πανδίωνος,99,38.026187,23.734580,59,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=38.026187%2C23.734580&heading=59,"38.02578,23.73481|38.02653,23.73422",R
