@@ -1,12 +1,12 @@
 """Step 3: how much tree shows in the photos facing each pavement. Usage: python detect.py SHARD SHARDS -> work/out/N.json
 Up to 6 photos spread along the block, April-October and panoramas first, each looking at the pavement. Photos taken at a
-corner look into the block. SegFormer-B4 (ADE20K) tells trees and palms from plants and grass. A pavement is left as soon
+corner are not used: they show the trees of the crossing street. SegFormer-B4 (ADE20K) tells trees and palms from plants and grass. A pavement is left as soon
 as one photo shows 5% trees or more, since it can no longer pass."""
 import json, math, os, sys, time
 import numpy as np, torch
 from PIL import Image
 from transformers import SegformerForSemanticSegmentation, SegformerImageProcessor
-from common import xy, at, bearing, nearest
+from common import xy, at, bearing, length, nearest
 from mly import photo
 SHARD, SHARDS = int(sys.argv[1]), int(sys.argv[2]); os.makedirs("work/out", exist_ok=True)
 S = json.load(open("work/sides.json"))[SHARD::SHARDS]
@@ -34,14 +34,14 @@ def summer(t): return bool(t) and 4 <= time.gmtime(t / 1000).tm_mon <= 10
 
 rows, t0 = [], time.time()
 for n, s in enumerate(S):
-    P = [xy(*p) for p in s["g"]]; near, seen = [], set()
+    P = [xy(*p) for p in s["g"]]; near, seen = [], set(); L = length(P); edge = min(8, .2 * L) / L
     for x, y in [at(P, q / 20) for q in range(21)]:
         for a in (-1, 0, 1):
             for b in (-1, 0, 1):
                 for i, p in grid.get((int(x // G) + a, int(y // G) + b), ()):
                     if i[0] in seen: continue
                     seen.add(i[0]); d, share = nearest(p, P)
-                    if d > 12: continue
+                    if d > 12 or not edge <= share <= 1 - edge: continue
                     target = at(P, min(.8, max(.2, share)), 6 if s["s"] == "L" else -6)
                     rel = (bearing(p, target) - i[4] + 540) % 360 - 180
                     if not i[5] and not 15 <= abs(rel) <= 110: continue
