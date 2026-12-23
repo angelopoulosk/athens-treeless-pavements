@@ -6,7 +6,7 @@ Finds pavements in the Municipality of Athens that probably have no street trees
 
 ## How it works
 
-For the councils around Athens, `streets.py` first builds the street network from OpenStreetMap, and the 1 m canopy height map stands in for the crowns, which exist only for the Municipality of Athens.
+For the councils around Athens, `streets.py` first builds the street network from OpenStreetMap, and the 1 m canopy height map stands in for the crowns, which exist only for the Municipality of Athens. A council's pavement is left out when more than 30% of it is under canopy of 3 m or higher.
 
 1. `sides.py`: splits the streets into pavements, corner to corner, and keeps those where satellite tree crowns cover at most 10%.
 2. `images.py`: finds the Mapillary photos near them.
