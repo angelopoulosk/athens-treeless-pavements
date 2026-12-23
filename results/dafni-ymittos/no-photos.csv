@@ -1,0 +1,389 @@
+﻿street,length_m,lat,lng,heading,street_view,block_key,side
+Πεντέλης,64,37.943625,23.744726,61,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.943625%2C23.744726&heading=61,"37.94337,23.7449|37.94388,23.74455",R
+Φίλωνος,43,37.943765,23.744350,324,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.943765%2C23.744350&heading=324,"37.94365,23.74415|37.94388,23.74455",L
+Φίλωνος,41,37.943985,23.744740,325,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.943985%2C23.744740&heading=325,"37.94388,23.74455|37.94409,23.74493",L
+Φίλωνος,41,37.943985,23.744740,145,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.943985%2C23.744740&heading=145,"37.94388,23.74455|37.94409,23.74493",R
+Πεντέλης,126,37.944380,23.744215,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.944380%2C23.744215&heading=242,"37.94388,23.74455|37.94488,23.74388",L
+Πεντέλης,126,37.944380,23.744215,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.944380%2C23.744215&heading=62,"37.94388,23.74455|37.94488,23.74388",R
+Φίλωνος,47,37.944220,23.745145,143,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.944220%2C23.745145&heading=143,"37.94409,23.74493|37.94435,23.74536",R
+Παλαιολόγου,124,37.944585,23.744600,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.944585%2C23.744600&heading=62,"37.94409,23.74493|37.94508,23.74427",R
+Παύλου Μελά,44,37.944770,23.743670,146,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.944770%2C23.743670&heading=146,"37.94466,23.74346|37.94488,23.74388",R
+Ολύμπου,115,37.945110,23.745555,240,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945110%2C23.745555&heading=240,"37.94466,23.74588|37.94556,23.74523",L
+Ολύμπου,115,37.945110,23.745555,60,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945110%2C23.745555&heading=60,"37.94466,23.74588|37.94556,23.74523",R
+Παύλου Μελά,41,37.944980,23.744075,147,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.944980%2C23.744075&heading=147,"37.94488,23.74388|37.94508,23.74427",R
+Παύλου Μελά,42,37.945180,23.744470,148,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945180%2C23.744470&heading=148,"37.94508,23.74427|37.94528,23.74467",R
+Απολλωνίας,61,37.945505,23.745765,60,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945505%2C23.745765&heading=60,"37.94527,23.74594|37.94574,23.74559",R
+Παύλου Μελά,58,37.945420,23.744950,148,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945420%2C23.744950&heading=148,"37.94528,23.74467|37.94556,23.74523",R
+Ορφέως,104,37.945685,23.744375,60,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945685%2C23.744375&heading=60,"37.94528,23.74467|37.94609,23.74408",R
+Παύλου Μελά,37,37.945650,23.745410,328,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945650%2C23.745410&heading=328,"37.94556,23.74523|37.94574,23.74559",L
+Παύλου Μελά,37,37.945650,23.745410,148,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945650%2C23.745410&heading=148,"37.94556,23.74523|37.94574,23.74559",R
+Ολύμπου,99,37.945950,23.744960,61,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945950%2C23.744960&heading=61,"37.94556,23.74523|37.94634,23.74469",R
+Βότση,62,37.945800,23.742235,332,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945800%2C23.742235&heading=332,"37.94567,23.74192|37.94593,23.74255",L
+Βότση,62,37.945800,23.742235,152,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945800%2C23.742235&heading=152,"37.94567,23.74192|37.94593,23.74255",R
+Παύλου Μελά,39,37.945835,23.745780,328,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945835%2C23.745780&heading=328,"37.94574,23.74559|37.94593,23.74597",L
+Αρτέμιδος,97,37.946117,23.729246,132,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946117%2C23.729246&heading=132,"37.94579,23.72888|37.94647,23.72956",R
+Ευριπίδου,21,37.945925,23.743795,308,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.945925%2C23.743795&heading=308,"37.94585,23.74372|37.946,23.74387",L
+Παύλου Μελά,50,37.946055,23.746210,327,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946055%2C23.746210&heading=327,"37.94593,23.74597|37.94618,23.74645",L
+Παύλου Μελά,50,37.946055,23.746210,147,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946055%2C23.746210&heading=147,"37.94593,23.74597|37.94618,23.74645",R
+Προύσσης,21,37.946045,23.743975,332,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946045%2C23.743975&heading=332,"37.946,23.74387|37.94609,23.74408",L
+Προύσσης,60,37.946215,23.744385,333,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946215%2C23.744385&heading=333,"37.94609,23.74408|37.94634,23.74469",L
+Προύσσης,60,37.946215,23.744385,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946215%2C23.744385&heading=153,"37.94609,23.74408|37.94634,23.74469",R
+Βότση,134,37.946460,23.743815,332,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946460%2C23.743815&heading=332,"37.94618,23.74314|37.94674,23.74449",L
+Οδυσσέως,86,37.946510,23.746195,59,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946510%2C23.746195&heading=59,"37.94618,23.74645|37.94684,23.74594",R
+Αρτέμιδος,91,37.946854,23.729737,290,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946854%2C23.729737&heading=290,"37.94647,23.72956|37.94724,23.72991",L
+Αρτέμιδος,91,37.946854,23.729737,110,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946854%2C23.729737&heading=110,"37.94647,23.72956|37.94724,23.72991",R
+Κυμοθόης,64,37.946645,23.744890,197,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.946645%2C23.744890&heading=197,"37.94656,23.74524|37.94673,23.74454",L
+Αγίας Βαρβάρας,92,37.947110,23.733610,289,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947110%2C23.733610&heading=289,"37.94672,23.73344|37.9475,23.73378",L
+Αγίας Βαρβάρας,92,37.947110,23.733610,109,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947110%2C23.733610&heading=109,"37.94672,23.73344|37.9475,23.73378",R
+Υψηλάντου,86,37.947092,23.744500,61,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947092%2C23.744500&heading=61,"37.94673,23.74454|37.94743,23.74426",R
+Ακροπόλεως,62,37.947017,23.727559,77,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947017%2C23.727559&heading=77,"37.94674,23.7276|37.94729,23.72748",R
+Αρτέμιδος,56,37.947485,23.729985,104,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947485%2C23.729985&heading=104,"37.94724,23.72991|37.94773,23.73006",R
+Χρήστου Μιχαλοπούλου,67,37.947550,23.732500,287,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947550%2C23.732500&heading=287,"37.94726,23.73239|37.94784,23.73261",L
+Χρήστου Μιχαλοπούλου,67,37.947550,23.732500,107,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947550%2C23.732500&heading=107,"37.94726,23.73239|37.94784,23.73261",R
+Αφροδίτης,78,37.947385,23.734200,199,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947385%2C23.734200&heading=199,"37.94727,23.73462|37.9475,23.73378",L
+Αφροδίτης,78,37.947385,23.734200,19,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947385%2C23.734200&heading=19,"37.94727,23.73462|37.9475,23.73378",R
+Ακροπόλεως,137,37.947977,23.727312,79,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947977%2C23.727312&heading=79,"37.94737,23.72746|37.94857,23.7271",R
+Κερασούντος,48,37.947540,23.744495,329,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947540%2C23.744495&heading=329,"37.94743,23.74426|37.94765,23.74473",L
+Μωρία,44,37.947505,23.731685,190,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947505%2C23.731685&heading=190,"37.94747,23.73193|37.94754,23.73144",L
+Ανθίππου,59,37.947725,23.732025,286,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947725%2C23.732025&heading=286,"37.94747,23.73193|37.94798,23.73212",L
+Ανθίππου,59,37.947725,23.732025,106,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947725%2C23.732025&heading=106,"37.94747,23.73193|37.94798,23.73212",R
+Αγίας Βαρβάρας,46,37.947695,23.733870,290,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947695%2C23.733870&heading=290,"37.9475,23.73378|37.94789,23.73396",L
+Αγίας Βαρβάρας,46,37.947695,23.733870,110,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947695%2C23.733870&heading=110,"37.9475,23.73378|37.94789,23.73396",R
+Αλεξανδρείας,66,37.947825,23.731545,286,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947825%2C23.731545&heading=286,"37.94754,23.73144|37.94811,23.73165",L
+Αλεξανδρείας,66,37.947825,23.731545,106,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947825%2C23.731545&heading=106,"37.94754,23.73144|37.94811,23.73165",R
+Κανάκη,59,37.947630,23.734560,191,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947630%2C23.734560&heading=191,"37.94758,23.73489|37.94768,23.73423",L
+Κερασούντος,48,37.947755,23.744970,151,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947755%2C23.744970&heading=151,"37.94765,23.74473|37.94786,23.74521",R
+Αρτέμιδος,68,37.948030,23.730150,283,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948030%2C23.730150&heading=283,"37.94773,23.73006|37.94833,23.73024",L
+Αρτέμιδος,68,37.948030,23.730150,103,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948030%2C23.730150&heading=103,"37.94773,23.73006|37.94833,23.73024",R
+Αφροδίτης,46,37.947910,23.732365,200,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947910%2C23.732365&heading=200,"37.94784,23.73261|37.94798,23.73212",L
+Αφροδίτης,46,37.947910,23.732365,20,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947910%2C23.732365&heading=20,"37.94784,23.73261|37.94798,23.73212",R
+Χρήστου Μιχαλοπούλου,43,37.948025,23.732685,288,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948025%2C23.732685&heading=288,"37.94784,23.73261|37.94821,23.73276",L
+Χρήστου Μιχαλοπούλου,43,37.948025,23.732685,108,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948025%2C23.732685&heading=108,"37.94784,23.73261|37.94821,23.73276",R
+Πλουτάρχου,80,37.947890,23.734415,180,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.947890%2C23.734415&heading=180,"37.94789,23.73396|37.94789,23.73487",R
+Αγίας Βαρβάρας,54,37.948120,23.734060,289,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948120%2C23.734060&heading=289,"37.94789,23.73396|37.94835,23.73416",L
+Αγίας Βαρβάρας,54,37.948120,23.734060,109,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948120%2C23.734060&heading=109,"37.94789,23.73396|37.94835,23.73416",R
+Λυσίππου,51,37.948120,23.734855,87,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948120%2C23.734855&heading=87,"37.94789,23.73487|37.94835,23.73484",R
+Αφροδίτης,44,37.948045,23.731885,199,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948045%2C23.731885&heading=199,"37.94798,23.73212|37.94811,23.73165",L
+Ανθίππου,42,37.948160,23.732190,107,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948160%2C23.732190&heading=107,"37.94798,23.73212|37.94834,23.73226",R
+Αφροδίτης,44,37.948158,23.731408,189,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948158%2C23.731408&heading=189,"37.94811,23.73165|37.94819,23.73116",L
+Αλεξανδρείας,42,37.948290,23.731720,107,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948290%2C23.731720&heading=107,"37.94811,23.73165|37.94847,23.73179",R
+Δαρδανελλίων,74,37.948470,23.729215,292,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948470%2C23.729215&heading=292,"37.94816,23.72906|37.94878,23.72937",L
+Δαρδανελλίων,74,37.948470,23.729215,112,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948470%2C23.729215&heading=112,"37.94816,23.72906|37.94878,23.72937",R
+Τραπεζούντος,64,37.948175,23.740175,179,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948175%2C23.740175&heading=179,"37.94817,23.73981|37.94818,23.74054",R
+Αλαμάνας,66,37.948480,23.731240,282,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948480%2C23.731240&heading=282,"37.94819,23.73116|37.94877,23.73132",L
+Πλουτάρχου,46,37.948275,23.732510,18,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948275%2C23.732510&heading=18,"37.94821,23.73276|37.94834,23.73226",R
+Μελιτίνης,22,37.948320,23.743245,268,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948320%2C23.743245&heading=268,"37.94822,23.74325|37.94842,23.74324",L
+Μάνης,28,37.948380,23.749245,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948380%2C23.749245&heading=62,"37.94827,23.74932|37.94849,23.74917",R
+Καραμπατή,56,37.948390,23.749600,332,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948390%2C23.749600&heading=332,"37.94827,23.74932|37.94851,23.74988",L
+Αρτέμιδος,66,37.948620,23.730330,284,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948620%2C23.730330&heading=284,"37.94833,23.73024|37.94891,23.73042",L
+Αρτέμιδος,66,37.948620,23.730330,104,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948620%2C23.730330&heading=104,"37.94833,23.73024|37.94891,23.73042",R
+Πλουτάρχου,44,37.948405,23.732025,199,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948405%2C23.732025&heading=199,"37.94834,23.73226|37.94847,23.73179",L
+Πλουτάρχου,44,37.948405,23.732025,19,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948405%2C23.732025&heading=19,"37.94834,23.73226|37.94847,23.73179",R
+Ερατούς,60,37.948344,23.734501,1,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948344%2C23.734501&heading=1,"37.94835,23.73416|37.94835,23.73484",L
+Αγίας Βαρβάρας,24,37.948455,23.734200,287,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948455%2C23.734200&heading=287,"37.94835,23.73416|37.94856,23.73424",L
+Αγίας Βαρβάρας,24,37.948455,23.734200,107,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948455%2C23.734200&heading=107,"37.94835,23.73416|37.94856,23.73424",R
+Ερατούς,84,37.948495,23.735285,338,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948495%2C23.735285&heading=338,"37.94835,23.73484|37.94864,23.73573",L
+Ερατούς,84,37.948495,23.735285,158,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948495%2C23.735285&heading=158,"37.94835,23.73484|37.94864,23.73573",R
+,27,37.948425,23.743395,178,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948425%2C23.743395&heading=178,"37.94842,23.74324|37.94843,23.74355",R
+Τσούμπελη,57,37.948590,23.749470,157,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948590%2C23.749470&heading=157,"37.94849,23.74917|37.94869,23.74977",R
+Μάνης,34,37.948625,23.749080,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948625%2C23.749080&heading=242,"37.94849,23.74917|37.94876,23.74899",L
+Καλαβρύτων,22,37.948600,23.749825,244,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948600%2C23.749825&heading=244,"37.94851,23.74988|37.94869,23.74977",L
+Καλαβρύτων,22,37.948600,23.749825,64,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948600%2C23.749825&heading=64,"37.94851,23.74988|37.94869,23.74977",R
+Κατριβάνου,38,37.948620,23.734040,201,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948620%2C23.734040&heading=201,"37.94856,23.73424|37.94868,23.73384",L
+Πλαταιών,49,37.948730,23.731595,190,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948730%2C23.731595&heading=190,"37.94869,23.73187|37.94877,23.73132",L
+Τσούμπελη,41,37.948775,23.749980,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948775%2C23.749980&heading=153,"37.94869,23.74977|37.94886,23.75019",R
+Καλαβρύτων,35,37.948835,23.749685,245,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948835%2C23.749685&heading=245,"37.94869,23.74977|37.94898,23.7496",L
+Καλαβρύτων,35,37.948835,23.749685,65,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948835%2C23.749685&heading=65,"37.94869,23.74977|37.94898,23.7496",R
+Τσαλίκη,59,37.948870,23.749295,335,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948870%2C23.749295&heading=335,"37.94876,23.74899|37.94898,23.7496",L
+Τσαλίκη,59,37.948870,23.749295,155,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948870%2C23.749295&heading=155,"37.94876,23.74899|37.94898,23.7496",R
+Μάνης,36,37.948905,23.748900,64,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948905%2C23.748900&heading=64,"37.94876,23.74899|37.94905,23.74881",R
+Δαρδανελλίων,56,37.949015,23.729485,111,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949015%2C23.729485&heading=111,"37.94878,23.72937|37.94925,23.7296",R
+Σωκίων,42,37.948965,23.746585,150,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.948965%2C23.746585&heading=150,"37.94887,23.74638|37.94906,23.74679",R
+Αρτέμιδος,64,37.949190,23.730505,283,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949190%2C23.730505&heading=283,"37.94891,23.73042|37.94947,23.73059",L
+Αρτέμιδος,64,37.949190,23.730505,103,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949190%2C23.730505&heading=103,"37.94891,23.73042|37.94947,23.73059",R
+Μπουμπουλίνας,36,37.949059,23.750273,68,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949059%2C23.750273&heading=68,"37.94891,23.75035|37.94921,23.75021",R
+Τσαλίκη,59,37.949095,23.749905,335,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949095%2C23.749905&heading=335,"37.94898,23.7496|37.94921,23.75021",L
+Τσαλίκη,59,37.949095,23.749905,155,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949095%2C23.749905&heading=155,"37.94898,23.7496|37.94921,23.75021",R
+Καλαβρύτων,35,37.949125,23.749520,66,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949125%2C23.749520&heading=66,"37.94898,23.7496|37.94927,23.74944",R
+Σαπφούς,52,37.949178,23.726263,221,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949178%2C23.726263&heading=221,"37.94902,23.72648|37.94933,23.72604",L
+Σαπφούς,52,37.949178,23.726263,41,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949178%2C23.726263&heading=41,"37.94902,23.72648|37.94933,23.72604",R
+Κοντόπουλου,60,37.949160,23.749125,156,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949160%2C23.749125&heading=156,"37.94905,23.74881|37.94927,23.74944",R
+Ερμού,32,37.949285,23.750925,249,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949285%2C23.750925&heading=249,"37.94915,23.75099|37.94942,23.75086",L
+Τσαλίκη,62,37.949316,23.750535,158,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949316%2C23.750535&heading=158,"37.94921,23.75021|37.94942,23.75086",R
+Κίου,31,37.949280,23.729425,12,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949280%2C23.729425&heading=12,"37.94925,23.7296|37.94931,23.72925",R
+Κοντόπουλου,83,37.949430,23.749870,335,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949430%2C23.749870&heading=335,"37.94927,23.74944|37.94959,23.7503",L
+Κοντόπουλου,83,37.949430,23.749870,155,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949430%2C23.749870&heading=155,"37.94927,23.74944|37.94959,23.7503",R
+Όθωνος,52,37.949520,23.729375,295,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949520%2C23.729375&heading=295,"37.94931,23.72925|37.94973,23.7295",L
+Όθωνος,52,37.949520,23.729375,115,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949520%2C23.729375&heading=115,"37.94931,23.72925|37.94973,23.7295",R
+Ιεραπετριτάκη,58,37.949493,23.752475,56,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949493%2C23.752475&heading=56,"37.94932,23.75271|37.94971,23.75229",R
+Σαπφούς,47,37.949475,23.725845,223,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949475%2C23.725845&heading=223,"37.94933,23.72604|37.94962,23.72565",L
+Σαπφούς,47,37.949475,23.725845,43,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949475%2C23.725845&heading=43,"37.94933,23.72604|37.94962,23.72565",R
+Κερασούντος,54,37.949455,23.748885,334,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949455%2C23.748885&heading=334,"37.94935,23.74861|37.94956,23.74916",L
+Κερασούντος,54,37.949455,23.748885,154,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949455%2C23.748885&heading=154,"37.94935,23.74861|37.94956,23.74916",R
+Αντιγόνης,47,37.949720,23.732825,289,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949720%2C23.732825&heading=289,"37.94952,23.73274|37.94992,23.73291",L
+Αντιγόνης,47,37.949720,23.732825,109,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949720%2C23.732825&heading=109,"37.94952,23.73274|37.94992,23.73291",R
+Κερασούντος,101,37.949760,23.749675,334,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949760%2C23.749675&heading=334,"37.94956,23.74916|37.94996,23.75019",L
+Κερασούντος,101,37.949760,23.749675,154,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949760%2C23.749675&heading=154,"37.94956,23.74916|37.94996,23.75019",R
+Λυσίου,76,37.949900,23.725895,305,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949900%2C23.725895&heading=305,"37.94962,23.72565|37.95018,23.72614",L
+Λυσίου,76,37.949900,23.725895,125,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949900%2C23.725895&heading=125,"37.94962,23.72565|37.95018,23.72614",R
+Μπουμπουλίνας,30,37.949840,23.750270,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949840%2C23.750270&heading=62,"37.94972,23.75035|37.94996,23.75019",R
+Όθωνος,38,37.949885,23.729590,295,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949885%2C23.729590&heading=295,"37.94973,23.7295|37.95004,23.72968",L
+Όθωνος,38,37.949885,23.729590,115,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949885%2C23.729590&heading=115,"37.94973,23.7295|37.95004,23.72968",R
+Αβέρωφ Γ.,20,37.949850,23.737195,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949850%2C23.737195&heading=82,"37.94976,23.73721|37.94994,23.73718",R
+Μ. Μαυρογένους,54,37.949831,23.750983,197,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949831%2C23.750983&heading=197,"37.94976,23.75128|37.94984,23.75068",L
+Τριπόλεως,41,37.949790,23.740795,177,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949790%2C23.740795&heading=177,"37.94978,23.74056|37.9498,23.74103",R
+Νικοπόλεως,70,37.950095,23.740600,276,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950095%2C23.740600&heading=276,"37.94978,23.74056|37.95041,23.74064",L
+Τριπόλεως,43,37.949800,23.741335,180,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949800%2C23.741335&heading=180,"37.9498,23.74109|37.9498,23.74158",R
+Ιωακείμ Εφέσου,42,37.949925,23.746440,330,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949925%2C23.746440&heading=330,"37.94983,23.74623|37.95002,23.74665",L
+Τριπόλεως,48,37.949870,23.739730,5,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949870%2C23.739730&heading=5,"37.94985,23.74|37.94989,23.73946",R
+Μαδύτου,64,37.950014,23.744322,212,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950014%2C23.744322&heading=212,"37.94986,23.74463|37.9502,23.74406",L
+Μαδύτου,64,37.950014,23.744322,32,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950014%2C23.744322&heading=32,"37.94986,23.74463|37.9502,23.74406",R
+Ευαγγελιστρίας,54,37.950064,23.744798,121,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950064%2C23.744798&heading=121,"37.94986,23.74463|37.95027,23.74496",R
+Γιάννη Ρίτσου,22,37.949970,23.754260,270,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949970%2C23.754260&heading=270,"37.94987,23.75426|37.95007,23.75426",L
+Γιάννη Ρίτσου,22,37.949970,23.754260,90,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.949970%2C23.754260&heading=90,"37.94987,23.75426|37.95007,23.75426",R
+Ειδομένης,119,37.950151,23.740049,151,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950151%2C23.740049&heading=151,"37.94989,23.73946|37.95041,23.74064",R
+Αβέρωφ,49,37.950160,23.737140,262,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950160%2C23.737140&heading=262,"37.94994,23.73718|37.95038,23.7371",L
+Αβέρωφ,49,37.950160,23.737140,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950160%2C23.737140&heading=82,"37.94994,23.73718|37.95038,23.7371",R
+Δημητρίου Καρδάμυλα,48,37.950065,23.748475,334,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950065%2C23.748475&heading=334,"37.94997,23.74823|37.95016,23.74872",L
+Μάνης,37,37.950120,23.748135,243,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950120%2C23.748135&heading=243,"37.94997,23.74823|37.95027,23.74804",L
+Μάνης,37,37.950120,23.748135,63,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950120%2C23.748135&heading=63,"37.94997,23.74823|37.95027,23.74804",R
+Ναυαρίνου,81,37.950145,23.729240,197,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950145%2C23.729240&heading=197,"37.95004,23.72968|37.95025,23.7288",L
+Ναυαρίνου,81,37.950145,23.729240,17,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950145%2C23.729240&heading=17,"37.95004,23.72968|37.95025,23.7288",R
+Αρματωλών,36,37.950210,23.731240,281,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950210%2C23.731240&heading=281,"37.95005,23.7312|37.95037,23.73128",L
+Αρματωλών,36,37.950210,23.731240,101,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950210%2C23.731240&heading=101,"37.95005,23.7312|37.95037,23.73128",R
+Γιάννη Ρίτσου,41,37.950255,23.754266,91,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950255%2C23.754266&heading=91,"37.95007,23.75426|37.95044,23.75427",R
+Καλαβρύτων,35,37.950300,23.748625,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950300%2C23.748625&heading=242,"37.95016,23.74872|37.95044,23.74853",L
+Νίκης,41,37.950280,23.725945,213,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950280%2C23.725945&heading=213,"37.95018,23.72614|37.95038,23.72575",L
+Νίκης,41,37.950280,23.725945,33,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950280%2C23.725945&heading=33,"37.95018,23.72614|37.95038,23.72575",R
+Ελευθερωτών,61,37.950300,23.744385,159,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950300%2C23.744385&heading=159,"37.9502,23.74406|37.9504,23.74471",R
+Ναυαρίνου,32,37.950290,23.728625,196,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950290%2C23.728625&heading=196,"37.95025,23.7288|37.95033,23.72845",L
+Ναυαρίνου,32,37.950290,23.728625,16,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950290%2C23.728625&heading=16,"37.95025,23.7288|37.95033,23.72845",R
+Ζωοδόχου Πηγής,44,37.950440,23.728875,107,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950440%2C23.728875&heading=107,"37.95025,23.7288|37.95063,23.72895",R
+Σικελιανού Άγγελου,42,37.950310,23.731505,199,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950310%2C23.731505&heading=199,"37.95025,23.73173|37.95037,23.73128",L
+Σικελιανού Άγγελου,42,37.950310,23.731505,19,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950310%2C23.731505&heading=19,"37.95025,23.73173|37.95037,23.73128",R
+Αγίας Φωτεινής,26,37.950335,23.744835,213,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950335%2C23.744835&heading=213,"37.95027,23.74496|37.9504,23.74471",L
+Σαμίου,47,37.950355,23.748285,336,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950355%2C23.748285&heading=336,"37.95027,23.74804|37.95044,23.74853",L
+Σαμίου,47,37.950355,23.748285,156,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950355%2C23.748285&heading=156,"37.95027,23.74804|37.95044,23.74853",R
+Μάνης,35,37.950415,23.747955,65,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950415%2C23.747955&heading=65,"37.95027,23.74804|37.95056,23.74787",R
+Δημητρίου Καρδάμυλα,66,37.950397,23.749347,335,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950397%2C23.749347&heading=335,"37.95027,23.74901|37.95054,23.74967",L
+Δημητρίου Καρδάμυλα,66,37.950397,23.749347,155,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950397%2C23.749347&heading=155,"37.95027,23.74901|37.95054,23.74967",R
+Μιλτιάδου,60,37.950343,23.736760,353,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950343%2C23.736760&heading=353,"37.95031,23.73642|37.95038,23.7371",L
+Μιλτιάδου,60,37.950343,23.736760,173,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950343%2C23.736760&heading=173,"37.95031,23.73642|37.95038,23.7371",R
+Κανάρη,27,37.950430,23.736410,266,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950430%2C23.736410&heading=266,"37.95031,23.73642|37.95055,23.7364",L
+Κανάρη,27,37.950430,23.736410,86,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950430%2C23.736410&heading=86,"37.95031,23.73642|37.95055,23.7364",R
+Ναυαρίνου,37,37.950380,23.728250,198,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950380%2C23.728250&heading=198,"37.95033,23.72845|37.95043,23.72805",L
+Ναυαρίνου,37,37.950380,23.728250,18,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950380%2C23.728250&heading=18,"37.95033,23.72845|37.95043,23.72805",R
+Αιγαίου,44,37.950515,23.728535,110,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950515%2C23.728535&heading=110,"37.95033,23.72845|37.9507,23.72862",R
+Ανδρομάχης,81,37.950688,23.725993,302,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950688%2C23.725993&heading=302,"37.95038,23.72575|37.95102,23.72616",L
+Ανδρομάχης,81,37.950688,23.725993,122,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950688%2C23.725993&heading=122,"37.95038,23.72575|37.95102,23.72616",R
+Αβέρωφ,28,37.950505,23.737077,262,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950505%2C23.737077&heading=262,"37.95038,23.7371|37.95063,23.73706",L
+Αβέρωφ,28,37.950505,23.737077,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950505%2C23.737077&heading=82,"37.95038,23.7371|37.95063,23.73706",R
+Έλλης,54,37.950420,23.735215,173,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950420%2C23.735215&heading=173,"37.95039,23.73491|37.95045,23.73552",R
+Ειδομένης,35,37.950490,23.740815,150,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950490%2C23.740815&heading=150,"37.95041,23.74064|37.95057,23.74099",R
+Καλαβρύτων,24,37.950535,23.748460,60,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950535%2C23.748460&heading=60,"37.95044,23.74853|37.95063,23.74839",R
+Σαμίου,56,37.950554,23.748815,333,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950554%2C23.748815&heading=333,"37.95044,23.74853|37.95071,23.74904",L
+Σαμίου,56,37.950554,23.748815,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950554%2C23.748815&heading=153,"37.95044,23.74853|37.95071,23.74904",R
+Έλλης,78,37.950498,23.735960,172,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950498%2C23.735960&heading=172,"37.95045,23.73552|37.95055,23.7364",R
+Καραγεώργου,22,37.950635,23.749635,254,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950635%2C23.749635&heading=254,"37.95054,23.74967|37.95073,23.7496",L
+Καραγεώργου,22,37.950635,23.749635,74,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950635%2C23.749635&heading=74,"37.95054,23.74967|37.95073,23.7496",R
+Έλλης,59,37.950592,23.736730,351,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950592%2C23.736730&heading=351,"37.95055,23.7364|37.95063,23.73706",L
+Έλλης,59,37.950592,23.736730,171,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950592%2C23.736730&heading=171,"37.95055,23.7364|37.95063,23.73706",R
+Ιονίων Νήσων,107,37.950755,23.752920,25,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950755%2C23.752920&heading=25,"37.95055,23.75347|37.95096,23.75237",R
+Καβάλας,30,37.950665,23.728785,195,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950665%2C23.728785&heading=195,"37.95063,23.72895|37.9507,23.72862",L
+Ζωοδόχου Πηγής,43,37.950815,23.729030,109,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950815%2C23.729030&heading=109,"37.95063,23.72895|37.951,23.72911",R
+Αβέρωφ,50,37.950854,23.737015,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950854%2C23.737015&heading=82,"37.95063,23.73706|37.95108,23.73698",R
+,30,37.950630,23.748220,0,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950630%2C23.748220&heading=0,"37.95063,23.74805|37.95063,23.74839",L
+,30,37.950630,23.748220,180,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950630%2C23.748220&heading=180,"37.95063,23.74805|37.95063,23.74839",R
+Ιωακείμ Εφέσου,29,37.950695,23.748195,150,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950695%2C23.748195&heading=150,"37.95063,23.74805|37.95076,23.74834",R
+Λακεδαίμονος,59,37.950780,23.734575,20,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950780%2C23.734575&heading=20,"37.95069,23.73489|37.95087,23.73426",R
+Κρήτης,50,37.950690,23.749322,170,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950690%2C23.749322&heading=170,"37.95071,23.74904|37.95073,23.7496",R
+Κρήτης,25,37.950770,23.748200,185,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950770%2C23.748200&heading=185,"37.95076,23.74834|37.95078,23.74806",L
+Κρήτης,42,37.950800,23.747820,186,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950800%2C23.747820&heading=186,"37.95078,23.74806|37.95082,23.74758",L
+Λακεδαίμονος,53,37.950955,23.733980,201,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950955%2C23.733980&heading=201,"37.95087,23.73426|37.95104,23.7337",L
+Λακεδαίμονος,53,37.950955,23.733980,21,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.950955%2C23.733980&heading=21,"37.95087,23.73426|37.95104,23.7337",R
+Μαυροκορδάτου,62,37.951140,23.734350,105,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951140%2C23.734350&heading=105,"37.95087,23.73426|37.95141,23.73444",R
+Πίνδου,42,37.951000,23.727855,192,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951000%2C23.727855&heading=192,"37.95096,23.72809|37.95104,23.72762",L
+Ιωσηφίδου,54,37.951115,23.752605,140,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951115%2C23.752605&heading=140,"37.95096,23.75237|37.95127,23.75284",R
+Ζωοδόχου Πηγής,41,37.951175,23.729180,288,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951175%2C23.729180&heading=288,"37.951,23.72911|37.95135,23.72925",L
+Ζωοδόχου Πηγής,41,37.951175,23.729180,108,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951175%2C23.729180&heading=108,"37.951,23.72911|37.95135,23.72925",R
+Δερβενακίων,56,37.951042,23.736665,350,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951042%2C23.736665&heading=350,"37.951,23.73635|37.95108,23.73698",L
+Δερβενακίων,56,37.951042,23.736665,170,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951042%2C23.736665&heading=170,"37.951,23.73635|37.95108,23.73698",R
+Κανάρη,53,37.951240,23.736325,265,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951240%2C23.736325&heading=265,"37.951,23.73635|37.95148,23.7363",L
+Κανάρη,53,37.951240,23.736325,85,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951240%2C23.736325&heading=85,"37.951,23.73635|37.95148,23.7363",R
+Αρκαδίου,40,37.951090,23.730540,196,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951090%2C23.730540&heading=196,"37.95104,23.73076|37.95114,23.73032",L
+Χρήστου Μιχαλοπούλου,24,37.951145,23.733735,105,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951145%2C23.733735&heading=105,"37.95104,23.7337|37.95125,23.73377",R
+Μπιζανίου,56,37.951320,23.727495,98,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951320%2C23.727495&heading=98,"37.95107,23.72745|37.95157,23.72754",R
+Αντιγόνης,24,37.951190,23.733605,290,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951190%2C23.733605&heading=290,"37.95109,23.73356|37.95129,23.73365",L
+Ιονίων Νήσων,27,37.951130,23.751050,10,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951130%2C23.751050&heading=10,"37.95111,23.7512|37.95115,23.7509",R
+Αρκαδίου,97,37.951245,23.729785,194,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951245%2C23.729785&heading=194,"37.95114,23.73032|37.95135,23.72925",L
+Χρήστου Μιχαλοπούλου,36,37.951411,23.733806,100,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951411%2C23.733806&heading=100,"37.95125,23.73377|37.95157,23.73385",R
+Δημοσθένους,43,37.951345,23.734670,200,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951345%2C23.734670&heading=200,"37.95128,23.7349|37.95141,23.73444",L
+Δημοσθένους,43,37.951345,23.734670,20,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951345%2C23.734670&heading=20,"37.95128,23.7349|37.95141,23.73444",R
+Αγίας Βαρβάρας,33,37.951430,23.734900,270,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951430%2C23.734900&heading=270,"37.95128,23.7349|37.95158,23.7349",L
+Σκουφά,97,37.951510,23.729935,210,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951510%2C23.729935&heading=210,"37.95129,23.73041|37.95173,23.72946",L
+Σκουφά,97,37.951510,23.729935,30,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951510%2C23.729935&heading=30,"37.95129,23.73041|37.95173,23.72946",R
+Κολοκοτρώνη,44,37.951320,23.753075,9,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951320%2C23.753075&heading=9,"37.95129,23.75332|37.95135,23.75283",R
+Διστόμου,43,37.951480,23.753365,281,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951480%2C23.753365&heading=281,"37.95129,23.75332|37.95167,23.75341",L
+Μυκηνών,106,37.951405,23.735705,171,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951405%2C23.735705&heading=171,"37.95133,23.73511|37.95148,23.7363",R
+Ζωοδόχου Πηγής,30,37.951479,23.729309,112,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951479%2C23.729309&heading=112,"37.95135,23.72925|37.95161,23.72936",R
+Δημοσθένους,55,37.951490,23.734145,199,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951490%2C23.734145&heading=199,"37.95141,23.73444|37.95157,23.73385",L
+Δημοσθένους,55,37.951490,23.734145,19,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951490%2C23.734145&heading=19,"37.95141,23.73444|37.95157,23.73385",R
+Κανάρη,52,37.951715,23.736275,265,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951715%2C23.736275&heading=265,"37.95148,23.7363|37.95195,23.73625",L
+Κανάρη,52,37.951715,23.736275,85,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951715%2C23.736275&heading=85,"37.95148,23.7363|37.95195,23.73625",R
+Αραχναίων,37,37.951540,23.727745,190,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951540%2C23.727745&heading=190,"37.95151,23.72795|37.95157,23.72754",L
+Αραχναίων,37,37.951540,23.727745,10,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951540%2C23.727745&heading=10,"37.95151,23.72795|37.95157,23.72754",R
+Δήλου,88,37.951700,23.734420,198,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951700%2C23.734420&heading=198,"37.95158,23.7349|37.95182,23.73394",L
+Αγίας Βαρβάρας,34,37.951735,23.734910,273,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951735%2C23.734910&heading=273,"37.95158,23.7349|37.95189,23.73492",L
+Μπιζανίου,42,37.951775,23.727505,283,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951775%2C23.727505&heading=283,"37.95159,23.72745|37.95196,23.72756",L
+Μπιζανίου,42,37.951775,23.727505,103,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951775%2C23.727505&heading=103,"37.95159,23.72745|37.95196,23.72756",R
+Τσακάλωφ,26,37.951735,23.728625,104,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951735%2C23.728625&heading=104,"37.95162,23.72859|37.95185,23.72866",R
+Κολοκοτρώνη,101,37.951705,23.749510,8,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951705%2C23.749510&heading=8,"37.95164,23.75008|37.95177,23.74894",R
+Θείρων,42,37.951960,23.748970,97,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951960%2C23.748970&heading=97,"37.95177,23.74894|37.95215,23.749",R
+Άτλαντος,63,37.951890,23.727910,194,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951890%2C23.727910&heading=194,"37.95182,23.72826|37.95196,23.72756",L
+Άτλαντος,63,37.951890,23.727910,14,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951890%2C23.727910&heading=14,"37.95182,23.72826|37.95196,23.72756",R
+Χρήστου Μιχαλοπούλου,32,37.951960,23.733985,104,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951960%2C23.733985&heading=104,"37.95182,23.73394|37.9521,23.73403",R
+Ελευθερίου Βενιζέλου,25,37.951860,23.735060,15,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951860%2C23.735060&heading=15,"37.95183,23.7352|37.95189,23.73492",R
+Ελευθερίου Βενιζέλου,56,37.951865,23.735515,352,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951865%2C23.735515&heading=352,"37.95183,23.7352|37.9519,23.73583",L
+Ελευθερίου Βενιζέλου,56,37.951865,23.735515,172,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951865%2C23.735515&heading=172,"37.95183,23.7352|37.9519,23.73583",R
+Αγίας Βαρβάρας,46,37.952035,23.735165,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952035%2C23.735165&heading=82,"37.95183,23.7352|37.95224,23.73513",R
+Εθνομαρτύρων,43,37.952065,23.747975,288,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952065%2C23.747975&heading=288,"37.95188,23.7479|37.95225,23.74805",L
+Εθνομαρτύρων,43,37.952065,23.747975,108,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952065%2C23.747975&heading=108,"37.95188,23.7479|37.95225,23.74805",R
+Ελευθερίου Βενιζέλου,81,37.951995,23.734475,197,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951995%2C23.734475&heading=197,"37.95189,23.73492|37.9521,23.73403",L
+Ελευθερίου Βενιζέλου,81,37.951995,23.734475,17,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951995%2C23.734475&heading=17,"37.95189,23.73492|37.9521,23.73403",R
+Ελευθερίου Βενιζέλου,37,37.951925,23.736040,351,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.951925%2C23.736040&heading=351,"37.9519,23.73583|37.95195,23.73625",L
+Χρήστου Μιχαλοπούλου,41,37.952280,23.734085,284,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952280%2C23.734085&heading=284,"37.9521,23.73403|37.95246,23.73414",L
+Χρήστου Μιχαλοπούλου,41,37.952280,23.734085,104,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952280%2C23.734085&heading=104,"37.9521,23.73403|37.95246,23.73414",R
+Διστόμου,90,37.952350,23.734635,196,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952350%2C23.734635&heading=196,"37.95224,23.73513|37.95246,23.73414",L
+Διστόμου,90,37.952350,23.734635,16,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952350%2C23.734635&heading=16,"37.95224,23.73513|37.95246,23.73414",R
+Κρέσνας,43,37.952370,23.730775,208,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952370%2C23.730775&heading=208,"37.95228,23.73099|37.95246,23.73056",L
+Όθωνος,41,37.952424,23.731140,129,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952424%2C23.731140&heading=129,"37.95228,23.73099|37.95256,23.7313",R
+Ροδόπης,41,37.952430,23.731470,224,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952430%2C23.731470&heading=224,"37.9523,23.73164|37.95256,23.7313",L
+Σινώπης,101,37.952480,23.749640,188,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952480%2C23.749640&heading=188,"37.95242,23.75021|37.95254,23.74907",L
+Ροδόπης,46,37.952700,23.731110,223,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952700%2C23.731110&heading=223,"37.95256,23.7313|37.95284,23.73092",L
+Ροδόπης,46,37.952700,23.731110,43,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952700%2C23.731110&heading=43,"37.95256,23.7313|37.95284,23.73092",R
+Όθωνος,61,37.952713,23.731587,325,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952713%2C23.731587&heading=325,"37.95256,23.7313|37.95287,23.73187",L
+Αρχιμανδρίτου Τσακιράκη,55,37.952835,23.747450,97,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952835%2C23.747450&heading=97,"37.95259,23.74741|37.95308,23.74749",R
+Πραξιτέλους,41,37.952695,23.728630,207,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952695%2C23.728630&heading=207,"37.95261,23.72884|37.95278,23.72842",L
+Πραξιτέλους,41,37.952695,23.728630,27,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952695%2C23.728630&heading=27,"37.95261,23.72884|37.95278,23.72842",R
+Κουντουριώτου,27,37.952895,23.731055,333,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952895%2C23.731055&heading=333,"37.95284,23.73092|37.95295,23.73119",L
+Κουντουριώτου,27,37.952895,23.731055,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.952895%2C23.731055&heading=153,"37.95284,23.73092|37.95295,23.73119",R
+Μιαούλη,37,37.953014,23.731768,241,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953014%2C23.731768&heading=241,"37.95287,23.73187|37.95316,23.73167",L
+Κουντουριώτου,48,37.953055,23.731430,151,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953055%2C23.731430&heading=151,"37.95295,23.73119|37.95316,23.73167",R
+Ανδρέα Δημητρίου,36,37.953110,23.731150,259,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953110%2C23.731150&heading=259,"37.95295,23.73119|37.95327,23.73111",L
+Αρχιμανδρίτου Παρίση,28,37.953090,23.751370,9,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953090%2C23.751370&heading=9,"37.95307,23.75153|37.95311,23.75121",R
+Μελίνας Μερκούρη,32,37.953155,23.751385,217,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953155%2C23.751385&heading=217,"37.95307,23.75153|37.95324,23.75124",L
+Αρχιμανδρίτου Παρίση,78,37.953155,23.750770,7,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953155%2C23.750770&heading=7,"37.95311,23.75121|37.9532,23.75033",R
+Καλύμνου,62,37.953410,23.739296,84,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953410%2C23.739296&heading=84,"37.95313,23.73933|37.95369,23.73926",R
+Γιαννιτσών,65,37.953201,23.730751,346,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953201%2C23.730751&heading=346,"37.95315,23.73039|37.95327,23.73111",L
+Γιαννιτσών,65,37.953201,23.730751,166,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953201%2C23.730751&heading=166,"37.95315,23.73039|37.95327,23.73111",R
+Γιαννιτσών,53,37.953229,23.730110,208,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953229%2C23.730110&heading=208,"37.95315,23.73039|37.95334,23.72984",L
+Παπαφλέσσα,33,37.953300,23.730410,96,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953300%2C23.730410&heading=96,"37.95315,23.73039|37.95345,23.73043",R
+Γυμναστηρίου,31,37.953165,23.739685,354,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953165%2C23.739685&heading=354,"37.95315,23.73951|37.95318,23.73986",L
+Γυμναστηρίου,31,37.953165,23.739685,174,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953165%2C23.739685&heading=174,"37.95315,23.73951|37.95318,23.73986",R
+Κουντουριώτου,40,37.953245,23.731870,152,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953245%2C23.731870&heading=152,"37.95316,23.73167|37.95333,23.73207",R
+Γυμναστηρίου,52,37.953205,23.740155,354,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953205%2C23.740155&heading=354,"37.95318,23.73986|37.95323,23.74045",L
+Ψαρών,64,37.953465,23.739825,264,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953465%2C23.739825&heading=264,"37.95318,23.73986|37.95375,23.73979",L
+Ψαρών,64,37.953465,23.739825,84,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953465%2C23.739825&heading=84,"37.95318,23.73986|37.95375,23.73979",R
+Τζαβέλλα,59,37.953470,23.731545,79,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953470%2C23.731545&heading=79,"37.95321,23.73161|37.95373,23.73148",R
+Γυμναστηρίου,63,37.953305,23.741375,353,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953305%2C23.741375&heading=353,"37.95327,23.74102|37.95334,23.74173",L
+Κουντουριώτου,32,37.953400,23.732230,331,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953400%2C23.732230&heading=331,"37.95333,23.73207|37.95347,23.73239",L
+Κουντουριώτου,32,37.953400,23.732230,151,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953400%2C23.732230&heading=151,"37.95333,23.73207|37.95347,23.73239",R
+Αμβροσίου Μοσχονησίων,28,37.953350,23.746145,351,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953350%2C23.746145&heading=351,"37.95333,23.74599|37.95337,23.7463",L
+Κεφαλληνίας,35,37.953490,23.729900,108,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953490%2C23.729900&heading=108,"37.95334,23.72984|37.95364,23.72996",R
+Αντρέα Λεντάκη,104,37.953425,23.742310,170,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953425%2C23.742310&heading=170,"37.95334,23.74173|37.95351,23.74289",R
+Αμβροσίου Μοσχονησίων,42,37.953395,23.746540,172,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953395%2C23.746540&heading=172,"37.95337,23.7463|37.95342,23.74678",R
+Εθνάρχου Μακαρίου,59,37.953445,23.734755,166,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953445%2C23.734755&heading=166,"37.95338,23.73443|37.95351,23.73508",R
+Αρχιμανδρίτου Παρίση,81,37.953445,23.748010,187,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953445%2C23.748010&heading=187,"37.9534,23.74847|37.95349,23.74755",L
+Αμβροσίου Μοσχονησίων,68,37.953455,23.747165,173,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953455%2C23.747165&heading=173,"37.95342,23.74678|37.95349,23.74755",R
+Σκρά,46,37.953545,23.730195,207,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953545%2C23.730195&heading=207,"37.95345,23.73043|37.95364,23.72996",L
+Κουντουριώτου,41,37.953560,23.732595,331,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953560%2C23.732595&heading=331,"37.95347,23.73239|37.95365,23.7328",L
+Κουντουριώτου,41,37.953560,23.732595,151,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953560%2C23.732595&heading=151,"37.95347,23.73239|37.95365,23.7328",R
+Μάρκου Μπότσαρη,35,37.953610,23.732295,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953610%2C23.732295&heading=242,"37.95347,23.73239|37.95375,23.7322",L
+Μάρκου Μπότσαρη,35,37.953610,23.732295,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953610%2C23.732295&heading=62,"37.95347,23.73239|37.95375,23.7322",R
+Αγγελετοπούλου,38,37.953660,23.733310,240,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953660%2C23.733310&heading=240,"37.95351,23.73342|37.95381,23.7332",L
+Αγγελετοπούλου,38,37.953660,23.733310,60,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953660%2C23.733310&heading=60,"37.95351,23.73342|37.95381,23.7332",R
+Γεωργίου Σεφέρη,140,37.953680,23.734190,344,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953680%2C23.734190&heading=344,"37.95351,23.73342|37.95385,23.73496",L
+Γεωργίου Σεφέρη,140,37.953680,23.734190,164,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953680%2C23.734190&heading=164,"37.95351,23.73342|37.95385,23.73496",R
+Αγίας Βαρβάρας,39,37.953680,23.735020,254,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953680%2C23.735020&heading=254,"37.95351,23.73508|37.95385,23.73496",L
+Κουντουριώτου,39,37.953730,23.733000,333,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953730%2C23.733000&heading=333,"37.95365,23.7328|37.95381,23.7332",L
+Κουντουριώτου,39,37.953730,23.733000,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953730%2C23.733000&heading=153,"37.95365,23.7328|37.95381,23.7332",R
+Νέας Χαλκηδόνος,79,37.953965,23.732585,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953965%2C23.732585&heading=242,"37.95365,23.7328|37.95428,23.73237",L
+Νέας Χαλκηδόνος,79,37.953965,23.732585,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953965%2C23.732585&heading=62,"37.95365,23.7328|37.95428,23.73237",R
+Αντρέα Λεντάκη,46,37.953695,23.744190,170,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953695%2C23.744190&heading=170,"37.95366,23.74393|37.95373,23.74445",R
+Χίου,47,37.953720,23.739525,352,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953720%2C23.739525&heading=352,"37.95369,23.73926|37.95375,23.73979",L
+Χίου,47,37.953720,23.739525,172,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953720%2C23.739525&heading=172,"37.95369,23.73926|37.95375,23.73979",R
+Καλύμνου,34,37.953840,23.739230,261,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953840%2C23.739230&heading=261,"37.95369,23.73926|37.95399,23.7392",L
+Νόρμαν,63,37.953740,23.731840,358,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953740%2C23.731840&heading=358,"37.95373,23.73148|37.95375,23.7322",L
+Νόρμαν,63,37.953740,23.731840,178,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953740%2C23.731840&heading=178,"37.95373,23.73148|37.95375,23.7322",R
+Τζαβέλλα,37,37.953895,23.731445,260,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953895%2C23.731445&heading=260,"37.95373,23.73148|37.95406,23.73141",L
+Τζαβέλλα,37,37.953895,23.731445,80,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953895%2C23.731445&heading=80,"37.95373,23.73148|37.95406,23.73141",R
+Αντρέα Λεντάκη,47,37.953755,23.744715,353,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953755%2C23.744715&heading=353,"37.95373,23.74445|37.95378,23.74498",L
+Μάρκου Μπότσαρη,44,37.953925,23.732080,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953925%2C23.732080&heading=242,"37.95375,23.7322|37.9541,23.73196",L
+Μάρκου Μπότσαρη,44,37.953925,23.732080,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953925%2C23.732080&heading=62,"37.95375,23.7322|37.9541,23.73196",R
+Χίου,50,37.953780,23.740070,352,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953780%2C23.740070&heading=352,"37.95375,23.73979|37.95381,23.74035",L
+Χίου,50,37.953780,23.740070,172,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953780%2C23.740070&heading=172,"37.95375,23.73979|37.95381,23.74035",R
+Ψαρών,54,37.953990,23.739745,262,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953990%2C23.739745&heading=262,"37.95375,23.73979|37.95423,23.7397",L
+Ψαρών,54,37.953990,23.739745,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953990%2C23.739745&heading=82,"37.95375,23.73979|37.95423,23.7397",R
+Αγγελετοπούλου,36,37.953950,23.733100,241,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953950%2C23.733100&heading=241,"37.95381,23.7332|37.95409,23.733",L
+Αγγελετοπούλου,36,37.953950,23.733100,61,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953950%2C23.733100&heading=61,"37.95381,23.7332|37.95409,23.733",R
+Παναγή Τσαλδάρη,149,37.953985,23.734020,165,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953985%2C23.734020&heading=165,"37.95381,23.7332|37.95416,23.73484",R
+Χίου,50,37.953840,23.740630,352,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953840%2C23.740630&heading=352,"37.95381,23.74035|37.95387,23.74091",L
+Χίου,50,37.953840,23.740630,172,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953840%2C23.740630&heading=172,"37.95381,23.74035|37.95387,23.74091",R
+Κρεστένων,32,37.953955,23.740325,82,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.953955%2C23.740325&heading=82,"37.95381,23.74035|37.9541,23.7403",R
+Αγίας Βαρβάρας,36,37.954005,23.734900,73,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954005%2C23.734900&heading=73,"37.95385,23.73496|37.95416,23.73484",R
+Γρηγορίου Κυδωνιών,88,37.954095,23.749085,188,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954095%2C23.749085&heading=188,"37.95404,23.74958|37.95415,23.74859",L
+Γρηγορίου Κυδωνιών,88,37.954095,23.749085,8,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954095%2C23.749085&heading=8,"37.95404,23.74958|37.95415,23.74859",R
+Μεσολογγίου,49,37.954074,23.731687,356,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954074%2C23.731687&heading=356,"37.95406,23.73141|37.9541,23.73196",L
+Μεσολογγίου,49,37.954074,23.731687,176,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954074%2C23.731687&heading=176,"37.95406,23.73141|37.9541,23.73196",R
+Τζαβέλλα,51,37.954285,23.731355,259,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954285%2C23.731355&heading=259,"37.95406,23.73141|37.95451,23.7313",L
+Τζαβέλλα,51,37.954285,23.731355,79,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954285%2C23.731355&heading=79,"37.95406,23.73141|37.95451,23.7313",R
+Γεωργίου Μπουζιάνη,49,37.954150,23.733270,344,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954150%2C23.733270&heading=344,"37.95409,23.733|37.95421,23.73354",L
+Γεωργίου Μπουζιάνη,49,37.954150,23.733270,164,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954150%2C23.733270&heading=164,"37.95409,23.733|37.95421,23.73354",R
+Αγγελετοπούλου,44,37.954265,23.732880,242,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954265%2C23.732880&heading=242,"37.95409,23.733|37.95444,23.73276",L
+Αγγελετοπούλου,44,37.954265,23.732880,62,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954265%2C23.732880&heading=62,"37.95409,23.733|37.95444,23.73276",R
+Μεσολογγίου,41,37.954190,23.732165,331,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954190%2C23.732165&heading=331,"37.9541,23.73196|37.95428,23.73237",L
+Μεσολογγίου,41,37.954190,23.732165,151,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954190%2C23.732165&heading=151,"37.9541,23.73196|37.95428,23.73237",R
+Μάρκου Μπότσαρη,80,37.954415,23.731740,241,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954415%2C23.731740&heading=241,"37.9541,23.73196|37.95473,23.73152",L
+Μάρκου Μπότσαρη,80,37.954415,23.731740,61,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954415%2C23.731740&heading=61,"37.9541,23.73196|37.95473,23.73152",R
+Γρηγορίου Κυδωνιών,133,37.954235,23.747840,188,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954235%2C23.747840&heading=188,"37.95415,23.74859|37.95432,23.74709",L
+Αγίας Βαρβάρας,35,37.954315,23.734790,76,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954315%2C23.734790&heading=76,"37.95416,23.73484|37.95447,23.73474",R
+Γεωργίου Μπουζιάνη,53,37.954270,23.733830,345,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954270%2C23.733830&heading=345,"37.95421,23.73354|37.95433,23.73412",L
+Γεωργίου Μπουζιάνη,53,37.954270,23.733830,165,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954270%2C23.733830&heading=165,"37.95421,23.73354|37.95433,23.73412",R
+Μεσολογγίου,39,37.954360,23.732565,333,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954360%2C23.732565&heading=333,"37.95428,23.73237|37.95444,23.73276",L
+Μεσολογγίου,39,37.954360,23.732565,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954360%2C23.732565&heading=153,"37.95428,23.73237|37.95444,23.73276",R
+Νέας Χαλκηδόνος,79,37.954590,23.732145,240,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954590%2C23.732145&heading=240,"37.95428,23.73237|37.9549,23.73192",L
+Νέας Χαλκηδόνος,79,37.954590,23.732145,60,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954590%2C23.732145&heading=60,"37.95428,23.73237|37.9549,23.73192",R
+Γεωργίου Μπουζιάνη,57,37.954400,23.734430,344,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954400%2C23.734430&heading=344,"37.95433,23.73412|37.95447,23.73474",L
+Γεωργίου Μπουζιάνη,57,37.954400,23.734430,164,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954400%2C23.734430&heading=164,"37.95433,23.73412|37.95447,23.73474",R
+Ιερού Λόχου,40,37.954595,23.742485,74,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954595%2C23.742485&heading=74,"37.95442,23.74255|37.95477,23.74242",R
+Γεωργίου Μπουζιάνη,75,37.954555,23.735155,345,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954555%2C23.735155&heading=345,"37.95447,23.73474|37.95464,23.73557",L
+Γεωργίου Μπουζιάνη,75,37.954555,23.735155,165,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954555%2C23.735155&heading=165,"37.95447,23.73474|37.95464,23.73557",R
+Ελευθερίας,25,37.954680,23.731395,333,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954680%2C23.731395&heading=333,"37.95463,23.73127|37.95473,23.73152",L
+Ελευθερίας,25,37.954680,23.731395,153,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954680%2C23.731395&heading=153,"37.95463,23.73127|37.95473,23.73152",R
+Σεϊζάνη,40,37.954830,23.741875,71,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954830%2C23.741875&heading=71,"37.95466,23.74195|37.955,23.7418",R
+Ελευθερίας,40,37.954815,23.731720,332,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954815%2C23.731720&heading=332,"37.95473,23.73152|37.9549,23.73192",L
+Ελευθερίας,40,37.954815,23.731720,152,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954815%2C23.731720&heading=152,"37.95473,23.73152|37.9549,23.73192",R
+,38,37.954930,23.739975,263,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954930%2C23.739975&heading=263,"37.95476,23.74|37.9551,23.73995",L
+,38,37.954930,23.739975,83,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.954930%2C23.739975&heading=83,"37.95476,23.74|37.9551,23.73995",R
+Ηλία Ηλιού,29,37.955075,23.739790,349,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955075%2C23.739790&heading=349,"37.95505,23.73963|37.9551,23.73995",L
+Ηλία Ηλιού,29,37.955075,23.739790,169,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955075%2C23.739790&heading=169,"37.95505,23.73963|37.9551,23.73995",R
+Μαινεμένης,36,37.955415,23.745310,23,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955415%2C23.745310&heading=23,"37.95535,23.7455|37.95548,23.74512",R
+Περγάμου,46,37.955545,23.745595,291,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955545%2C23.745595&heading=291,"37.95535,23.7455|37.95574,23.74569",L
+Αδριανουπόλεως,81,37.955790,23.742575,73,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955790%2C23.742575&heading=73,"37.95544,23.74271|37.95614,23.74244",R
+Μαινεμένης,87,37.955640,23.744670,204,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955640%2C23.744670&heading=204,"37.95548,23.74512|37.9558,23.74422",L
+Ερασινίδου,47,37.955675,23.745220,112,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955675%2C23.745220&heading=112,"37.95548,23.74512|37.95587,23.74532",R
+Μόργκεντάου,78,37.955895,23.743075,74,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955895%2C23.743075&heading=74,"37.95556,23.7432|37.95623,23.74295",R
+Ελευθερίας,31,37.955710,23.733385,145,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955710%2C23.733385&heading=145,"37.95563,23.73324|37.95579,23.73353",R
+,29,37.955810,23.745940,115,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955810%2C23.745940&heading=115,"37.95569,23.74587|37.95593,23.74601",R
+Αμφικράτους,36,37.955805,23.745505,204,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955805%2C23.745505&heading=204,"37.95574,23.74569|37.95587,23.74532",L
+Χρυσίππου,81,37.956066,23.736219,173,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956066%2C23.736219&heading=173,"37.95575,23.73626|37.95611,23.73668",R
+Αμφικράτους,29,37.955920,23.745170,203,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955920%2C23.745170&heading=203,"37.95587,23.74532|37.95597,23.74502",L
+Αμφικράτους,29,37.955920,23.745170,23,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.955920%2C23.745170&heading=23,"37.95587,23.74532|37.95597,23.74502",R
+Ερασινίδου,82,37.956213,23.745489,291,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956213%2C23.745489&heading=291,"37.95587,23.74532|37.95656,23.74564",L
+Ερασινίδου,82,37.956213,23.745489,111,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956213%2C23.745489&heading=111,"37.95587,23.74532|37.95656,23.74564",R
+Λεωσθένους,28,37.956025,23.737185,258,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956025%2C23.737185&heading=258,"37.9559,23.73722|37.95615,23.73715",L
+Περγάμου,106,37.956430,23.746065,293,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956430%2C23.746065&heading=293,"37.95599,23.74583|37.95688,23.74627",L
+Περγάμου,106,37.956430,23.746065,113,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956430%2C23.746065&heading=113,"37.95599,23.74583|37.95688,23.74627",R
+Χρυσίππου,41,37.956128,23.736915,353,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956128%2C23.736915&heading=353,"37.95611,23.73668|37.95615,23.73715",L
+Χρυσίππου,41,37.956128,23.736915,173,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956128%2C23.736915&heading=173,"37.95611,23.73668|37.95615,23.73715",R
+Σεβδικίου,36,37.956785,23.748145,45,https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.956785%2C23.748145&heading=45,"37.95667,23.74829|37.9569,23.748",R
