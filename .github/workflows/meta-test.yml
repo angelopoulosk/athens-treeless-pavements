@@ -1,19 +1,27 @@
-# Branch meta-test only: a sheet of photos with what the model called trees, to check by eye. Photos (c) Mapillary contributors, CC BY-SA 4.0.
+# Branch meta-test only: photo sheets of pavements where the Meta canopy map shows nothing, to check by eye.
+# Photos (c) Mapillary contributors, CC BY-SA 4.0.
 name: meta test
 on:
-  push: { branches: [meta-test], paths: [.github/workflows/meta-test.yml, look.py] }
+  push: { branches: [meta-test], paths: [.github/workflows/meta-test.yml] }
 permissions: { contents: write }
 jobs:
-  look:
+  sheets:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { area: [kallithea, dafni-ymittos] } }
+    env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}", A: "${{ matrix.area }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
           pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet transformers pillow numpy
-      - run: python3 look.py kallithea
-        env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}" }
+          pip install --quiet transformers pillow numpy osmium shapely rasterio
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null
+          curl -sSfL --retry 5 --retry-all-errors --retry-delay 20 -A "fitepseto.com data build (https://fitepseto.com)" -o g.pbf https://download.geofabrik.de/europe/greece-latest.osm.pbf
+          osmium extract -b 23.60,37.88,23.90,38.12 g.pbf -o attica.osm.pbf --overwrite; rm g.pbf; mkdir -p chm
+          for t in 1221002030 1221002031 1221002032 1221002033 1221002120 1221002122; do aws s3 cp --no-sign-request --only-show-errors s3://dataforgood-fb-data/forests/v2/global/dinov3_global_chm_v2_ml3/chm/$t.tif chm/$t.tif; done
+          for m in 2 3; do CANOPY_M=$m python3 streets.py $A; COVER_OUT=work/cover$m-$A.json python3 sides.py $A; done
+          python3 images.py
+          python3 sample.py $A 60
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results && git commit -qm "Photo sheet: what the model called trees in Kallithea" && git push
+          git add results && git commit -qm "Photo sheets for a check by eye: $A"; for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
