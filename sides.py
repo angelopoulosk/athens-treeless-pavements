@@ -1,11 +1,13 @@
 """Step 1: the candidate pavements of one community.
 A pavement is one side of a block, corner to corner, with the same key and side as on fitepseto.com. It is a candidate when
 tree crowns seen from the satellite cover at most 10% of it, nobody has reported a tree pit or stump on it, it is at least
-20 m long, and nobody has answered it on the site yet. Usage: python sides.py AREA  ->  work/sides.json"""
+20 m long, and nobody has answered it on the site yet. For a council outside Athens the canopy height map (3 m or more) takes the place of the crowns, which exist only for Athens.
+Usage: python sides.py AREA  ->  work/sides.json"""
 import csv, gzip, json, math, os, re, sys, urllib.request
-from common import xy, length
-AREA = int(sys.argv[1]); os.makedirs("work", exist_ok=True)
-d = json.load(open(f"data/streets-{AREA}.json"))
+from common import xy, length, LAT0, LNG0, MX, MY
+os.makedirs("work", exist_ok=True)
+AREA = sys.argv[1]; FAR = not AREA.isdigit() or bool(os.environ.get("FROM_OSM"))  # built by streets.py
+d = json.load(open(f"{'work' if FAR else 'data'}/streets-{AREA}.json"))
 OFFSET = [9, 7, 5, 4]  # metres from the middle of the street to the pavement, per street class
 
 # ---------- the street network, walked as the site walks it ----------
@@ -64,6 +66,19 @@ def around(g, x, y):
     for i in (-1, 0, 1):
         for j in (-1, 0, 1): yield from g.get((int(x // G) + i, int(y // G) + j), ())
 crowns = grid([(*xy(float(r["lat"]), float(r["lng"])), float(r["r_m"])) for r in csv.DictReader(gzip.open("data/crowns.csv.gz", "rt"))])
+if FAR:
+    import numpy as np
+    z = np.load(f"work/canopy-{AREA}.npz"); TILES = []
+    for k in z.files:
+        if k[0] == "m": c, f, a, e, h, w = z["i" + k[1:]]; h, w = int(h), int(w); TILES.append((c, f, a, e, h, w, np.unpackbits(z[k])[:h * w].reshape(h, w)))
+    def covered(x, y):
+        la, ln = y / MY + LAT0, x / MX + LNG0; mx = math.radians(ln) * 6378137; my = math.log(math.tan(math.pi / 4 + math.radians(la) / 2)) * 6378137
+        for c, f, a, e, h, w, g in TILES:
+            i, j = int((my - f) // e), int((mx - c) // a)
+            if 0 <= i < h and 0 <= j < w: return bool(g[i, j])
+        return False
+else:
+    def covered(x, y): return any(math.hypot(x - c[0], y - c[1]) < c[2] + .5 for c in around(crowns, x, y))
 reports = grid([(*xy(r["lat"], r["lng"]), 0) for r in S["reports"] if r.get("lat") is not None])
 def look(P, sgn, near, far):
     """share of 2 m steps with a crown over the pavement, and whether a report lies on it"""
@@ -76,7 +91,7 @@ def look(P, sgn, near, far):
             cx, cy = a[0] + ux * t, a[1] + uy * t; n += 1; over = False
             for o in (near, (near + far) / 2, far):
                 x, y = cx - uy * o * sgn, cy + ux * o * sgn
-                over = over or any(math.hypot(x - c[0], y - c[1]) < c[2] + .5 for c in around(crowns, x, y))
+                over = over or covered(x, y)
             hit += over
             rep = rep or any(math.hypot(c[0] - cx, c[1] - cy) < far + 4 and (-uy * (c[0] - cx) + ux * (c[1] - cy)) * sgn > 0 for c in around(reports, cx, cy))
             t += 2
@@ -96,5 +111,5 @@ for key, (ids, name, cls) in blocks.items():
         out.append(dict(k=key, s=side, street=name, m=round(L), g=g))
 out.sort(key=lambda x: (x["k"], x["s"]))
 json.dump(out, open("work/sides.json", "w"), ensure_ascii=False)
-print(f"community {AREA}: {count['sides']} pavements of 20 m or more; left out: {count['crowns']} with crowns, {count['reports']} with reports, "
+print(f"{'community ' if AREA.isdigit() else ''}{AREA}: {count['sides']} pavements of 20 m or more; left out: {count['crowns']} with crowns, {count['reports']} with reports, "
       f"{count['answered']} answered; {len(out)} candidates, {sum(x['m'] for x in out) / 1000:.1f} km")

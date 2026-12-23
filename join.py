@@ -4,7 +4,7 @@
   no-photos.csv      the ones with no usable photo"""
 import csv, glob, json, math, os, sys
 from common import xy, at
-AREA = int(sys.argv[1]); OUT = f"results/dk{AREA}"; os.makedirs(OUT, exist_ok=True)
+AREA = int(sys.argv[1]) if sys.argv[1].isdigit() else sys.argv[1]; OUT = f"results/dk{AREA}" if isinstance(AREA, int) else f"results/{AREA}"; os.makedirs(OUT, exist_ok=True)
 rows = [r for f in glob.glob("work/out/*.json") for r in json.load(open(f))]; rows.sort(key=lambda r: (r["k"], r["s"]))
 total = len(json.load(open("work/sides.json")))
 if len(rows) < total: print(f"WARNING: {total - len(rows)} candidates are missing, a shard failed")
@@ -23,4 +23,4 @@ with open(OUT + "/no-photos.csv", "w", newline="", encoding="utf-8-sig") as f:
         from common import LAT0, LNG0, MX, MY
         la, ln = m[1] / MY + LAT0, m[0] / MX + LNG0
         w.writerow([r["street"], r["m"], f"{la:.6f}", f"{ln:.6f}", h, f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={la:.6f}%2C{ln:.6f}&heading={h}", r["k"], r["s"]])
-print(f"community {AREA}: {len(rows)} candidates, {len(ok)} pass, {len(none)} without photos")
+print(f"{'community ' if isinstance(AREA, int) else ''}{AREA}: {len(rows)} candidates, {len(ok)} pass, {len(none)} without photos")

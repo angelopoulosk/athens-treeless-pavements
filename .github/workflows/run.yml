@@ -1,4 +1,4 @@
-# Runs communities of Athens one after the other: write their numbers (1-7, with spaces) in run.txt and push, or start it by
+# Runs communities of Athens (1-7) or councils around it (ids of data/councils.json) one after the other: write them with spaces in run.txt and push, or start it by
 # hand from the Actions tab. When one community is done, the last job starts the next.
 # The Mapillary token is the MAPILLARY_TOKEN repository secret. Pull requests do not start this workflow.
 name: detect
@@ -8,7 +8,7 @@ on:
     paths: [run.txt]
   workflow_dispatch:
     inputs:
-      areas: { description: "Communities 1 to 7, with spaces, in order", required: true, type: string }
+      areas: { description: "Communities 1 to 7 or council ids, with spaces, in order", required: true, type: string }
 permissions:
   contents: read
 concurrency: detect
@@ -22,9 +22,28 @@ jobs:
       - id: a
         env: { ASKED: "${{ inputs.areas }}" }
         run: |
-          ALL="$(printf '%s' "${ASKED:-$(head -1 run.txt)}" | tr -cd '1-7 ' | xargs)"
+          ALL="$(printf '%s' "${ASKED:-$(head -1 run.txt)}" | tr -cd 'a-z0-9 -' | xargs)"
           A="${ALL%% *}"; REST="${ALL#"$A"}"; REST="${REST# }"
-          case "$A" in [1-7]) echo "area=$A" >> "$GITHUB_OUTPUT"; echo "rest=$REST" >> "$GITHUB_OUTPUT";; *) echo "Not a community: $A"; exit 1;; esac
+          echo "rest=$REST" >> "$GITHUB_OUTPUT"
+          case "$A" in [1-7]) ;; *) grep -q "\"id\":\"$A\"" data/councils.json || { echo "Not a community or council: $A"; exit 1; };; esac
+          echo "area=$A" >> "$GITHUB_OUTPUT"
+      - name: Streets and tree canopy of a council outside Athens
+        if: "!contains(fromJSON('[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\"]'), steps.a.outputs.area)"
+        env: { AREA: "${{ steps.a.outputs.area }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null
+          pip install --quiet osmium shapely rasterio numpy
+          UA="fitepseto.com data build (https://fitepseto.com)"
+          for u in https://download.geofabrik.de/europe/greece-latest.osm.pbf https://download.openstreetmap.fr/extracts/europe/greece-latest.osm.pbf; do
+            curl -sSfL --retry 4 --retry-all-errors --retry-delay 30 -A "$UA" -o greece.osm.pbf "$u" && break || echo "failed: $u"
+          done
+          osmium extract -b 23.60,37.88,23.90,38.12 greece.osm.pbf -o attica.osm.pbf --overwrite && rm greece.osm.pbf
+          mkdir -p chm
+          for t in 1221002030 1221002031 1221002032 1221002033 1221002120 1221002122; do
+            aws s3 cp --no-sign-request --only-show-errors s3://dataforgood-fb-data/forests/v2/global/dinov3_global_chm_v2_ml3/chm/$t.tif chm/$t.tif || echo "missing $t"
+          done
+          python3 streets.py "$AREA"
+          if [ "$AREA" = dafni-ymittos ]; then python3 streets.py 7 && python3 check.py; rm -f work/sides.json work/*-7.*; fi
       - run: python3 sides.py "${{ steps.a.outputs.area }}"
         env: { KEEP_DONE: "${{ steps.a.outputs.area == '7' && '1' || '' }}" } # the 7th was checked by hand: its answers measure the accuracy
       - run: python3 images.py
