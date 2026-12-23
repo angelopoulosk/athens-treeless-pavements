@@ -1,0 +1,16 @@
+# Branch meta-test only: photos of the pavements in val.json for a check by eye. Photos (c) Mapillary contributors, CC BY-SA 4.0.
+name: validation photos
+on:
+  push: { branches: [meta-test], paths: [val.py, val.json] }
+permissions: { contents: write }
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow && python3 val.py
+        env: { MAPILLARY_TOKEN: "${{ secrets.MAPILLARY_TOKEN }}" }
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/val && git commit -qm "Validation photos for 80 pavements" && git pull -q --rebase && git push
