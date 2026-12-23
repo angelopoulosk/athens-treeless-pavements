@@ -99,6 +99,7 @@ def look(P, sgn, near, far):
 
 # Crowns: 10%. The canopy height map also shows garden trees over the fence: at 10% it left out 69 of 202 pavements that walkers
 # found treeless, at 30% it loses few, and the photos decide (branch meta-test, 23 Dec 2026).
+COVER = {}
 LIMIT = .30 if FAR else .10
 out, count = [], dict(sides=0, crowns=0, reports=0, answered=0)
 for key, (ids, name, cls) in blocks.items():
@@ -108,6 +109,7 @@ for key, (ids, name, cls) in blocks.items():
         if not any(seg[a, b][k] for a, b in zip(ids, ids[1:])): continue
         count["sides"] += 1; o = OFFSET[cls]
         cover, rep = look(P, 1 if side == "L" else -1, max(2, o - 2), o + 3)
+        COVER[f"{key}#{side}"] = [round(cover, 3), name, round(L)]
         if cover > LIMIT: count["crowns"] += 1; continue
         if rep: count["reports"] += 1; continue
         if (key, side) in done: count["answered"] += 1; continue
